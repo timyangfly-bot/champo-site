@@ -50,6 +50,11 @@ const applyProductFilters=()=>{
   if(filterEmpty)filterEmpty.hidden=visible!==0;
 };
 [filterSearch,filterType,filterMaterial,filterSort].forEach(control=>control?.addEventListener('input',applyProductFilters));
+// Apply choices made while the deferred script was loading.
+if(productGrid && (filterSearch?.value || filterType?.value || filterMaterial?.value ||
+    (filterSort?.value && filterSort.value!=='default'))){
+  applyProductFilters();
+}
 filterReset?.addEventListener('click',()=>{
   if(filterSearch)filterSearch.value='';
   if(filterType)filterType.value='';
