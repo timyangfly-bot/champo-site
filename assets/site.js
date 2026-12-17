@@ -78,3 +78,25 @@ document.querySelector('[data-wechat-close]')?.addEventListener('click',closeWec
 document.addEventListener('keydown',event=>{if(event.key==='Escape')closeWechat()});
 document.querySelector('[data-wechat-copy]')?.addEventListener('click',async event=>{const button=event.currentTarget;try{await navigator.clipboard.writeText(button.dataset.wechatValue);button.textContent='Copied';setTimeout(()=>button.textContent='Copy number',1800)}catch{button.textContent='Select & copy the number above'}});
 document.querySelector('[data-contact-channel="whatsapp"]')?.addEventListener('click',()=>window.dataLayer?.push({event:'contact_click',contact_method:'whatsapp'}));
+
+// Shared disclosure for existing quote forms. The five pilot pages include it in HTML.
+for (const form of document.querySelectorAll('form[data-rfq-form]')) {
+  if (form.action !== 'https://formsubmit.co/sales@champoauto.com' ||
+      form.method !== 'post' || form.querySelector('.rfq-use')) continue;
+  const submit = form.querySelector('button[type="submit"]');
+  if (!submit) continue;
+  const notice = document.createElement('p');
+  notice.className = 'rfq-use';
+  notice.textContent = document.documentElement.lang.toLowerCase().startsWith('es')
+    ? 'CHAMPO usa FormSubmit para recibir tus datos y responder a tu solicitud. Evita incluir diseños confidenciales o información sensible.'
+    : 'CHAMPO uses FormSubmit to receive your details and respond to your request. Please leave out confidential designs and sensitive information.';
+  submit.before(notice);
+}
+
+// Reuse the existing controls and their event handlers, without covering product copy.
+const contactDock = document.querySelector('aside.floating-contact');
+if (contactDock) {
+  const intro = document.querySelector('section.contact#contact > div:first-child');
+  if (intro && !window.matchMedia('(min-width: 1600px)').matches) intro.append(contactDock);
+  else document.querySelector('footer')?.before(contactDock);
+}

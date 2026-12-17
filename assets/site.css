@@ -81,3 +81,98 @@
 @media(max-width:560px){.p26-18-dimension-list{display:grid;grid-template-columns:1fr;gap:0;margin:0 0 18px;padding:0;list-style:none;border:1px solid var(--line);background:#fff}.p26-18-dimension-list li{padding:12px 14px;border-bottom:1px solid var(--line)}.p26-18-dimension-list li:last-child{border-bottom:0}.p26-18-dimension-list strong,.p26-18-dimension-list span{display:block}.p26-18-dimension-list strong{color:var(--ink);font-size:14px;line-height:1.35}.p26-18-dimension-list span{margin-top:3px;color:var(--muted);font-size:12px;line-height:1.45}}
 .p26-18-faq{margin-top:36px;padding-top:26px;border-top:1px solid var(--line)}.p26-18-faq>.eyebrow{margin:0 0 8px;color:var(--orange);font-size:12px;font-weight:700;letter-spacing:.12em}.p26-18-faq h3{margin:0 0 16px;font-size:24px;line-height:1.25}.p26-18-faq details{border-top:1px solid var(--line);padding:15px 2px}.p26-18-faq details:last-of-type{border-bottom:1px solid var(--line)}.p26-18-faq summary{cursor:pointer;color:var(--ink);font-weight:700;line-height:1.5}.p26-18-faq details p{max-width:760px;margin:9px 0 0;color:var(--muted);font-size:14px;line-height:1.7}
 @media(max-width:560px){.p26-18-faq{margin-top:28px;padding-top:22px}.p26-18-faq h3{font-size:21px}.p26-18-faq details{padding:13px 1px}.p26-18-faq summary{font-size:14px}.p26-18-faq details p{font-size:13px}}
+
+/* Buyer evidence and inquiry disclosures */
+#contact > div > p:not(.eyebrow) {
+  max-width:500px; color:#c3cfd9; font-size:17px; line-height:1.65; margin-top:24px;
+}
+.buyer-evidence {
+  margin:26px 0 0; max-width:520px; color:#fff;
+  --buyer-rule:#435669; --buyer-focus:#ffab74;
+}
+#cotizar .buyer-evidence {
+  color:#112e47; --buyer-rule:#becdda; --buyer-focus:#a93d0e;
+  max-width:720px; margin:24px 0 32px;
+}
+.buyer-origin {display:flex; gap:16px; align-items:center; margin-bottom:16px}
+.buyer-origin img {width:clamp(80px,10vw,124px); height:auto; display:block; flex:none; border-radius:4px}
+.buyer-origin strong {display:block; font:700 16px/1.4 Arial,sans-serif}
+.buyer-origin span {display:block; font:400 14px/1.45 Arial,sans-serif; margin-top:5px}
+.buyer-resources {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 20px}
+.buyer-resources a {
+  display:flex; justify-content:space-between; align-items:center; gap:7px; padding:10px 0;
+  min-height:46px; color:inherit; font:700 14px/1.35 Arial,sans-serif;
+  border-top:1px solid var(--buyer-rule); text-decoration:none;
+}
+.buyer-resources span {font-size:18px; color:var(--buyer-focus)}
+.buyer-resources a:hover {text-decoration:underline; text-underline-offset:4px}
+.buyer-resources a:focus-visible {outline:2px solid var(--buyer-focus); outline-offset:2px}
+form[data-rfq-form] .rfq-use {
+  color:#d8e3eb; font:400 14px/1.5 Arial,sans-serif; letter-spacing:0; margin:0;
+  border-left:3px solid #f28a4c; padding:0 0 0 12px; text-align:left;
+}
+#cotizar [data-rfq-form] .rfq-use {color:#243e57; border-color:#a93d0e}
+@media(max-width:520px) {
+  .buyer-resources {grid-template-columns:1fr}
+  .buyer-origin {gap:12px}
+  .buyer-origin strong {font-size:15px}
+}
+/* Keep the controls in flow unless the desktop has space outside the reading column. */
+@media screen and (max-width:1599px) {
+  aside.floating-contact {
+    display:flex; flex-flow:row wrap; position:relative; inset:auto; align-items:center;
+    padding:0; gap:10px; width:fit-content; margin:24px auto; z-index:2;
+  }
+  #contact aside.floating-contact {margin:24px 0 0}
+  aside.floating-contact .contact-fab {
+    display:flex; align-items:center; justify-content:center; gap:7px; width:auto;
+    height:44px; margin:0; padding:0 13px; line-height:1; font-size:14px;
+    border-radius:6px; background:#fff; color:#12344a; box-shadow:inset 0 0 0 1px #cad7db;
+  }
+  .floating-contact .contact-fab svg {width:22px; height:22px; color:#067547}
+  .floating-contact .contact-fab span {
+    display:inline; position:static; opacity:1; transform:none; background:none;
+    color:inherit; padding:0; font:700 14px/1 Arial,sans-serif; letter-spacing:0;
+  }
+  .floating-contact .wechat-card {
+    position:absolute; inset:auto auto 52px 0; width:min(290px,calc(100vw - 58px)); z-index:5;
+  }
+  .floating-contact .wechat-card p {color:#425570; font-size:14px}
+  .floating-contact .wechat-close {margin:0; padding:4px 8px; color:#183246; background:white}
+  .floating-contact .wechat-copy {background:#112d44; color:white; margin-top:10px; padding:10px}
+  .floating-contact :is(a,button):focus-visible {outline:3px solid #e68042}
+}
+@media(max-width:365px) {
+  aside.floating-contact .contact-fab {padding:0 9px; gap:5px}
+  .floating-contact .contact-fab span {font-size:13px}
+}
+/* Allow buyers to view the entire, unobstructed photograph. */
+.factory-photo {display:block; height:100%; width:100%}
+.factory-photo span {
+  position:absolute; top:12px; right:12px; padding:8px 11px; background:#0c2438e8;
+  color:white; z-index:2; border-radius:4px; font:700 13px/1.3 Arial,sans-serif;
+}
+.factory-photo:focus-visible span {outline:3px solid #ffad6c}
+.factory figure figcaption,.factory figure::after {pointer-events:none}
+/* Site-specific audit figures are historical, not current capacity. */
+.factory-facts.site-audit-facts {grid-template-columns:repeat(4,minmax(0,1fr))}
+.factory-facts.site-audit-facts div {border:0; padding:20px 12px}
+.factory-facts.site-audit-facts div+div {border-left:1px solid #cbd5db}
+.factory .audit-context {font:400 15px/1.6 Arial,sans-serif; color:#304a5c; margin:14px 0 24px}
+.audit-context a,.certificate-note a,.info-grid a[href="/#social-audit"] {text-decoration:underline; text-underline-offset:3px}
+#social-audit .audit-overview {
+  background:#112e46; color:white; padding:30px; display:flex; flex-direction:column;
+  justify-content:center; align-items:flex-start; gap:14px; height:330px;
+}
+#social-audit .audit-overview strong {font-size:clamp(24px,2.2vw,34px); line-height:1.2}
+#social-audit .audit-overview span {font-size:14px; line-height:1.4}
+#social-audit .audit-overview span:first-child {font-size:12px; color:#ffae73; letter-spacing:.12em; font-weight:700}
+#social-audit .audit-overview p {font:400 15px/1.55 Arial,sans-serif; color:#e5eff7; margin:4px 0; letter-spacing:0}
+.certificate-card dd {overflow-wrap:anywhere}
+@media(max-width:900px) {
+  .factory-facts.site-audit-facts {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .factory-facts.site-audit-facts div:nth-child(odd) {border-left:0}
+  .factory-facts.site-audit-facts div:nth-child(n+3) {border-top:1px solid #cbd5db}
+  .factory-facts.site-audit-facts strong {font-size:18px}
+  #social-audit .audit-overview {min-height:265px; height:auto; padding:24px}
+}
