@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 636" width="960" height="636" role="img"><title>262800 · Side view of the expanded set</title><desc>Overall dimensions only. Internal proportions are illustrative.</desc><defs>
+  <pattern id="planMesh" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M-3 3L3-3M0 12L12 0M9 15L15 9" stroke="#c3d4df" stroke-width="1.7"></path></pattern>
+  <marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7Z" fill="#14354c"></path></marker>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#15364c} .size{font-weight:700;font-size:40px}
+    .planLabel{font-weight:700;font-size:23px;letter-spacing:3px;fill:#445f74}
+    .obj{stroke:#18384c;stroke-width:5;fill:#fff;stroke-linejoin:round}
+    .guide{stroke:#7995a8;stroke-width:2;stroke-dasharray:7 6}
+    .dim{stroke:#14354c;stroke-width:2.6;marker-start:url(#a);marker-end:url(#a)}
+    .part{fill:white;font-weight:bold;font-size:31px}
+  </style>
+ </defs><rect fill="#f6f9fb" width="960" height="636"/><path class="guide" d="M110 160V60 M806 160V60 M810 170H880 M810 530H880"/><path d="M112 88H804" class="dim"></path><g text-anchor="middle"><rect x="377" y="60" width="162" height="52" fill="#f6f9fb"></rect><text class="size" x="458" y="99">58 cm</text></g><g transform="translate(0 -490)"><g transform="translate(110 -330) scale(0.83453 1)">
+  <rect x="0" y="990" width="577" height="360" rx="10" fill="#d9e6ed" class="obj" style="fill:#d9e6ed"></rect>
+  <rect x="582" y="990" width="252" height="360" rx="12" class="obj" style="fill:#fff0e4"></rect>
+  <path d="M582 1011H834" stroke="#ce5424" stroke-width="8"></path>
+  <path d="M0 1123H577M582 1123H834" stroke="#3f5b70" stroke-width="4"></path>
+  <path d="M0 1123H577V1346H0ZM582 1123H834V1346H582Z" fill="url(#planMesh)"></path>
+  <path d="M142 991V1346M288 991V1346M433 991V1346" stroke="#7997a8" stroke-width="2" stroke-dasharray="6 5"></path>
+  <path d="M684 1069L708 1110L732 1069Z" fill="none" stroke="#14354c" stroke-width="6" stroke-linejoin="round"></path>
+  <path d="M558 1156H604" stroke="#14354c" stroke-width="16"></path>
+ </g><path d="M849 662V1018" class="dim"></path><g transform="translate(848 840) rotate(-90)"><rect x="-73" y="-23" width="146" height="50" fill="#f6f9fb"></rect><text class="size" text-anchor="middle" y="12">30 cm</text></g></g></svg>
